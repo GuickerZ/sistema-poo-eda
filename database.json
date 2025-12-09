@@ -1,0 +1,210 @@
+{
+  "pedidos": [
+    {
+      "id": "dhwzCTt0us4zKFNIYZBh5",
+      "nomeCliente": "Guilherme Matias",
+      "itens": [
+        {
+          "nome": "Livro - Tudo ficará bem por Maria Ed. Almeida",
+          "preco": 32.5,
+          "quantidade": 1
+        },
+        {
+          "nome": "Kit Jogo de Panelas",
+          "preco": 100,
+          "quantidade": 2
+        }
+      ],
+      "total": 232.5,
+      "status": "PAGO",
+      "criadoEm": "2025-12-09T19:48:40.526Z"
+    },
+    {
+      "id": "sgvbMG8afKFvK04kafzoe",
+      "nomeCliente": "Guilherme Matias",
+      "itens": [
+        {
+          "nome": "Livro",
+          "preco": 12,
+          "quantidade": 1
+        }
+      ],
+      "total": 12,
+      "status": "PAGO",
+      "criadoEm": "2025-12-09T20:02:07.088Z"
+    },
+    {
+      "id": "7i39MGacKIAGYkc30R9Q_",
+      "nomeCliente": "Guilherme Matias",
+      "itens": [
+        {
+          "nome": "Livro",
+          "preco": 12,
+          "quantidade": 1
+        }
+      ],
+      "total": 12,
+      "status": "PAGO",
+      "criadoEm": "2025-12-09T20:03:26.680Z"
+    },
+    {
+      "id": "1GCEhkHCEOQp5elpQfYFm",
+      "nomeCliente": "TESTE",
+      "itens": [
+        {
+          "nome": "E",
+          "preco": 2,
+          "quantidade": 1
+        }
+      ],
+      "total": 2,
+      "status": "PENDENTE",
+      "criadoEm": "2025-12-09T20:12:34.507Z"
+    },
+    {
+      "id": "12N3HUGe1ciuSLBHRfJZ3",
+      "nomeCliente": "TESTE",
+      "itens": [
+        {
+          "nome": "E",
+          "preco": 2,
+          "quantidade": 1
+        }
+      ],
+      "total": 2,
+      "status": "PAGO",
+      "criadoEm": "2025-12-09T20:14:57.954Z"
+    },
+    {
+      "id": "G4GXME8JUdB_iG58PcT7a",
+      "nomeCliente": "TESTE",
+      "itens": [
+        {
+          "nome": "E",
+          "preco": 2,
+          "quantidade": 1
+        }
+      ],
+      "total": 2,
+      "status": "PAGO",
+      "criadoEm": "2025-12-09T20:15:24.169Z"
+    },
+    {
+      "id": "A3IuFgxUBcFPNabRADZ2v",
+      "nomeCliente": "Guilherme Matias",
+      "itens": [
+        {
+          "nome": "rrwwer",
+          "preco": 2,
+          "quantidade": 1
+        }
+      ],
+      "total": 2,
+      "status": "PAGO",
+      "criadoEm": "2025-12-09T20:20:49.834Z"
+    },
+    {
+      "id": "OUxgVQ5wWckhOl1ccAoI8",
+      "nomeCliente": "Teste Postman",
+      "itens": [
+        {
+          "nome": "Item A",
+          "preco": 50,
+          "quantidade": 2
+        }
+      ],
+      "total": 100,
+      "status": "PENDENTE",
+      "criadoEm": "2025-12-09T20:28:52.723Z"
+    },
+    {
+      "id": "btsOy4CFcdtZ5OjbjyrwY",
+      "nomeCliente": "Teste Postman",
+      "itens": [
+        {
+          "nome": "Item A",
+          "preco": 50,
+          "quantidade": 2
+        }
+      ],
+      "total": 100,
+      "status": "PENDENTE",
+      "criadoEm": "2025-12-09T20:28:56.233Z"
+    },
+    {
+      "id": "uSg27fIWp28q2Qf7b_Y_7",
+      "nomeCliente": "teste",
+      "itens": [
+        {
+          "nome": "teste",
+          "preco": 23,
+          "quantidade": 1
+        },
+        {
+          "nome": "3re",
+          "preco": 3,
+          "quantidade": 1
+        }
+      ],
+      "total": 26,
+      "status": "PAGO",
+      "criadoEm": "2025-12-09T20:29:38.442Z"
+    },
+    {
+      "id": "81jQdck7fTds2czStyhgQ",
+      "nomeCliente": "Cliente Teste",
+      "itens": [
+        {
+          "nome": "Produto Demo",
+          "preco": 100,
+          "quantidade": 1
+        }
+      ],
+      "total": 100,
+      "status": "PENDENTE",
+      "criadoEm": "2025-12-09T20:41:42.652Z"
+    },
+    {
+      "id": "jxcoGqEaln0A4D_sF0AvC",
+      "nomeCliente": "Cliente Teste",
+      "itens": [
+        {
+          "nome": "Produto Demo",
+          "preco": 100,
+          "quantidade": 1
+        }
+      ],
+      "total": 100,
+      "status": "PENDENTE",
+      "criadoEm": "2025-12-09T20:41:43.044Z"
+    },
+    {
+      "id": "pQ-QmxiRV5ydBUz6nmLYa",
+      "nomeCliente": "Guilherme Matias",
+      "itens": [
+        {
+          "nome": "teste",
+          "preco": 23,
+          "quantidade": 5
+        }
+      ],
+      "total": 115,
+      "status": "PAGO",
+      "criadoEm": "2025-12-09T20:42:00.354Z"
+    },
+    {
+      "id": "NGRCJJjWJaHoiUxJskS19",
+      "nomeCliente": "dwdwd",
+      "itens": [
+        {
+          "nome": "wdwd",
+          "preco": 4,
+          "quantidade": 1
+        }
+      ],
+      "total": 4,
+      "status": "PAGO",
+      "criadoEm": "2025-12-09T20:54:15.100Z"
+    }
+  ]
+}
