@@ -17,7 +17,7 @@
 Este projeto implementa um backend para gestão de pedidos utilizando **Arquitetura Orientada a Eventos (EDA)**. O objetivo é demonstrar na prática os **4 Pilares da POO** e o **Padrão de Projeto Observer**.
 
 **Collection do Postman:**
-[Acessar Rotas no Postman](https://.postman.co/workspace/My-Workspace~2c2a32a0-3849-4718-80c0-5ccfd252218f/collection/33660292-0e2bf53c-0045-48c0-be13-6cd3f2c6b55f?action=share&creator=33660292)
+[Acessar Rotas no Postman](https://web.postman.co/workspace/2c2a32a0-3849-4718-80c0-5ccfd252218f/collection/33660292-0e2bf53c-0045-48c0-be13-6cd3f2c6b55f?action=share&source=copy-link&creator=33660292)
 
 ---
 
