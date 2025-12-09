@@ -1,7 +1,7 @@
 # Projeto Final - Unidade 4: Arquitetura de Software
 
 **INTEGRANTES DO GRUPO:**
-*   Guilherme Matias
+*   Guilherme Matias de Melo Soares
 *   Maria Eduarda Almeida de Noronha
 *   Maria Eduarda Xavier
 *   Mylena dos Santos
