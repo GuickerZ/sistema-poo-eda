@@ -50,6 +50,7 @@ A interface visual (`localhost:3000`) possui uma aba **"Postman Mode"** que pree
   "nomeCliente": "Guilherme Matias",
   "itens": [
     { "nome": "Livro - Tudo ficará bem por Maria Ed. Almeida", "preco": 32.5, "quantidade": 1 }
+    { "nome": "Teclado Aula f75", "preco": 357, "quantidade": 1 }
   ]
 }
 ```
@@ -61,7 +62,7 @@ A interface visual (`localhost:3000`) possui uma aba **"Postman Mode"** que pree
 ```json
 {
   "idPedido": "COLE_O_ID_AQUI",
-  "valor": 32.5
+  "valor": 379.5
 }
 ```
 
@@ -93,3 +94,11 @@ O padrão **Observer** foi implementado na classe `BarramentoEventos` (`src/even
 
 - **Problema:** Evitar que o Controller de Pagamento precise conhecer detalhes sobre envio de E-mail ou Webhooks.
 - **Solução:** O Controller apenas emite o evento `PAGAMENTO_RECEBIDO`. O Barramento avisa os "Listeners" registrados, que executam as ações em segundo plano. Isso garante o desacoplamento do sistema.
+
+
+## 🛠️ Tecnologias Utilizadas
+
+- **Linguagem:** TypeScript (Configurado com ESM)
+- **Framework Web:** Express
+- **Banco de Dados:** LowDB (JSON local)
+- **Design:** Arquitetura Orientada a Eventos
